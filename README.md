@@ -16,6 +16,10 @@ I enjoy working with real-world data—cleaning it, validating it, and turning a
 ---
 
 ### 🛠 Tools & Focus
-SQL, Python, R, Advanced Excel | Tableau, Alteryx  
-Data validation & QA, audit & debugging, workflow optimization | JIRA & internal analytics systems
+<p>
+  <img src="https://skillicons.dev/icons?i=python,r,postgres,excel,jira,git,github" />
+</p>
+
+Data analytics & BI (Tableau, Alteryx) · Data validation & QA · Audit, debugging & workflow optimization
+
 
