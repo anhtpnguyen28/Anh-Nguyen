@@ -15,10 +15,7 @@ I enjoy working with real-world data—cleaning it, validating it, and turning a
 
 ---
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anhtpnguyen28&show_icons=true&theme=tokyonight)
+### 🛠 Tools & Focus
+SQL, Python, R, Advanced Excel | Tableau, Alteryx  
+Data validation & QA, audit & debugging, workflow optimization | JIRA & internal analytics systems
 
-### 🛠 Tools & Technologies
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,sql,r,tableau,aws,docker,git,github,excel" />
-</p>
